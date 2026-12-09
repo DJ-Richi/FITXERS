@@ -1,7 +1,7 @@
 # Administració de Sistemes Informàtics en Xarxa
 # 
 # Autor: Ricard Bes Guimerà
-# Data: 19/11/2024
+# Data: 09/12/2026
 # Versió: 1
 #
 # Descripció: Comptar línies: Llegeix un fitxer i mostra quantes línies té.
