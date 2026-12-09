@@ -1,7 +1,7 @@
 # Administració de Sistemes Informàtics en Xarxa
 # 
 # Autor: Ricard Bes Guimerà
-# Data: 19/11/2024
+# Data: 09/12/2026
 # Versió: 1
 #
 # Descripció: Evitar que el programa es bloquegi si el fitxer està mal format: Suposa que tens un fitxer nombres.txt que hauria de contenir un nombre enter per línia. Fes un programaque llegeixi cada línia i la transformi en enter. Si alguna línia no és un enter vàlid, captura l’error i mostra un missatge, però continua amb la resta.
