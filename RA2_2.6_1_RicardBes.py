@@ -16,4 +16,4 @@ Fitxer = open("missatge.txt", "r")
 
 
 # Tancem el fitxer IMPORTANT sino passen coses que no volem que passon.
-Fitxer = closed()
+Fitxer.close()
