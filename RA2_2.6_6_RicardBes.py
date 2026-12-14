@@ -10,10 +10,9 @@
 
 try:
     # Intentem obrir el fitxer en mode escriptura
-    with open("resultats.txt", "w", encoding="utf-8") as fitxer:
-        fitxer.write("Aquest és el contingut nou.\n")
-    print("S'ha escrit correctament al fitxer resultats.txt.")
+   with open("dades.txt", "r") as fitxer:
+        contingut = fitxer.read()
+        print(contingut)
     # Pero si dona error.
-except PermissionError:
-    print("No es pot escriure al fitxer 'resultats.txt'. "
-          "Comprova els permisos o si el fitxer és només de lectura.")
+except FileNotFoundError:
+    print("Error: el fitxer 'dades.txt' no existeix.")
