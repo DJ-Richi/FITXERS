@@ -8,7 +8,7 @@
 # Especificacions: Programa que crei un fixer de text amb contingut a ma y que el llegeixi i el mostri per pantalla.
 
 # Crem i obrim el fitxer
-Fitxer = open("missatge.txt", "r")
+Fitxer = open('missatge.txt', "r")
 
 
 
